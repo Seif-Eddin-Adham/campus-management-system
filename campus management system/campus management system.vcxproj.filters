@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="models">
+      <UniqueIdentifier>{21f0fed8-9ab4-41ae-81c7-f0f55f37f32f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="strategy pattern">
+      <UniqueIdentifier>{2c8ac973-a93a-47f4-9667-59b2f1b3d106}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="factory pattern">
+      <UniqueIdentifier>{54161e24-0609-46dd-ad68-8c23cd6e0761}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="observer pattern">
+      <UniqueIdentifier>{3414b205-a2be-4218-9b6d-21632023329a}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="campus management system.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="student.cpp">
+      <Filter>models</Filter>
+    </ClCompile>
+    <ClCompile Include="instructor.cpp">
+      <Filter>models</Filter>
+    </ClCompile>
+    <ClCompile Include="course.cpp">
+      <Filter>models</Filter>
+    </ClCompile>
+    <ClCompile Include="classroom.cpp">
+      <Filter>models</Filter>
+    </ClCompile>
+    <ClCompile Include="emailNotification.cpp">
+      <Filter>factory pattern</Filter>
+    </ClCompile>
+    <ClCompile Include="SMSnotification.cpp">
+      <Filter>factory pattern</Filter>
+    </ClCompile>
+    <ClCompile Include="APPnotification.cpp">
+      <Filter>factory pattern</Filter>
+    </ClCompile>
+    <ClCompile Include="notificationFactory.cpp">
+      <Filter>factory pattern</Filter>
+    </ClCompile>
+    <ClCompile Include="RegularBookingStrategy.cpp">
+      <Filter>strategy pattern</Filter>
+    </ClCompile>
+    <ClCompile Include="InstructorBookingStrategy.cpp">
+      <Filter>strategy pattern</Filter>
+    </ClCompile>
+    <ClCompile Include="SpecialEventBookingStrategy.cpp">
+      <Filter>strategy pattern</Filter>
+    </ClCompile>
+    <ClCompile Include="BookingManager.cpp">
+      <Filter>strategy pattern</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="student.h">
+      <Filter>models</Filter>
+    </ClInclude>
+    <ClInclude Include="instructor.h">
+      <Filter>models</Filter>
+    </ClInclude>
+    <ClInclude Include="course.h">
+      <Filter>models</Filter>
+    </ClInclude>
+    <ClInclude Include="classroom.h">
+      <Filter>models</Filter>
+    </ClInclude>
+    <ClInclude Include="courseObserver.h">
+      <Filter>observer pattern</Filter>
+    </ClInclude>
+    <ClInclude Include="courseSubject.h">
+      <Filter>observer pattern</Filter>
+    </ClInclude>
+    <ClInclude Include="notification.h">
+      <Filter>factory pattern</Filter>
+    </ClInclude>
+    <ClInclude Include="emailNotification.h">
+      <Filter>factory pattern</Filter>
+    </ClInclude>
+    <ClInclude Include="SMSnotification.h">
+      <Filter>factory pattern</Filter>
+    </ClInclude>
+    <ClInclude Include="APPnotification.h">
+      <Filter>factory pattern</Filter>
+    </ClInclude>
+    <ClInclude Include="notificationFactory.h">
+      <Filter>factory pattern</Filter>
+    </ClInclude>
+    <ClInclude Include="BookingStrategy.h">
+      <Filter>strategy pattern</Filter>
+    </ClInclude>
+    <ClInclude Include="RegularBookingStrategy.h">
+      <Filter>strategy pattern</Filter>
+    </ClInclude>
+    <ClInclude Include="InstructorBookingStrategy.h">
+      <Filter>strategy pattern</Filter>
+    </ClInclude>
+    <ClInclude Include="SpecialEventBookingStrategy.h">
+      <Filter>strategy pattern</Filter>
+    </ClInclude>
+    <ClInclude Include="BookingManager.h">
+      <Filter>strategy pattern</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
