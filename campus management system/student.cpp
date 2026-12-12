@@ -1,4 +1,3 @@
-
 #include "Student.h"
 #include <iostream>
 #include "NotificationFactory.h"
@@ -45,11 +44,11 @@ void Student::update(
     const std::string& courseTitle,
     const std::string& newSchedule)
 {
-    // Create the appropriate notification using Factory
+    
     std::unique_ptr<Notification> notification =
         NotificationFactory::createNotification(notificationPreference);
 
-    // Determine the notification recipient
+    
     std::string recipient;
 
     switch (notificationPreference)
@@ -67,7 +66,7 @@ void Student::update(
         break;
     }
 
-    // Prepare the notification message
+    
     std::string message =
         "The schedule of course " +
         courseCode + " - " +
@@ -75,7 +74,7 @@ void Student::update(
         " has been updated. New Schedule: " +
         newSchedule;
 
-    // Send the notification
+    
     notification->send(recipient, message);
 }
 

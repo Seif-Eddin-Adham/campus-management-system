@@ -28,13 +28,13 @@ void Course::setSchedule(const std::string& newSchedule)
 
     schedule = newSchedule;
 
-    // Notify all registered observers
+    
     notifyObservers();
 }
 
 bool Course::enrollStudent(Student& student)
 {
-    // Check whether the student is already enrolled
+    
     for (Student* enrolled : enrolledStudents)
     {
         if (enrolled->getStudentID() == student.getStudentID())
@@ -44,7 +44,7 @@ bool Course::enrollStudent(Student& student)
         }
     }
 
-    // Check course capacity
+    
     if (enrolledStudents.size() >= maxStudents)
     {
         std::cout << "Course is full!\n";
@@ -53,7 +53,7 @@ bool Course::enrollStudent(Student& student)
 
     enrolledStudents.push_back(&student);
 
-    // Automatically register student as an observer
+    
     attachObserver(&student);
 
     std::cout << student.getName()
@@ -63,7 +63,7 @@ bool Course::enrollStudent(Student& student)
     return true;
 }
 
-// Register an observer
+
 void Course::attachObserver(CourseObserver* observer)
 {
     if (observer == nullptr)
@@ -78,7 +78,7 @@ void Course::attachObserver(CourseObserver* observer)
     }
 }
 
-// Remove an observer
+
 void Course::detachObserver(CourseObserver* observer)
 {
     observers.erase(
@@ -87,7 +87,7 @@ void Course::detachObserver(CourseObserver* observer)
     );
 }
 
-// Notify all observers
+
 void Course::notifyObservers()
 {
     for (CourseObserver* observer : observers)

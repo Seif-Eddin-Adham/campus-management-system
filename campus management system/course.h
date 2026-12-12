@@ -1,4 +1,3 @@
-
 #pragma once
 
 #include <string>
@@ -21,7 +20,7 @@ private:
 
     std::vector<Student*> enrolledStudents;
 
-    // Observer Pattern
+    
     std::vector<CourseObserver*> observers;
 
 public:
@@ -34,7 +33,7 @@ public:
 
     bool enrollStudent(Student& student);
 
-    // Subject Pattern Operations
+    
     void attachObserver(CourseObserver* observer) override;
     void detachObserver(CourseObserver* observer) override;
     void notifyObservers() override;

@@ -25,7 +25,7 @@ bool BookingManager::bookClassroom(
         return false;
     }
 
-    // Check for an existing reservation
+    
     for (const Reservation& reservation : reservations)
     {
         if (reservation.roomNumber == classroom.getRoomNumber() &&
@@ -38,14 +38,12 @@ bool BookingManager::bookClassroom(
         }
     }
 
-    // Apply the selected Strategy
     bool approved = strategy->book(
         classroom,
         attendees,
         daysInAdvance
     );
 
-    // Save the reservation only if approved
     if (approved)
     {
         reservations.push_back({

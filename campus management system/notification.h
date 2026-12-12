@@ -2,7 +2,7 @@
 
 #include <string>
 
-// Available notification types
+
 enum class NotificationType
 {
     Email,
@@ -10,7 +10,7 @@ enum class NotificationType
     InApp
 };
 
-// Abstract notification interface
+
 class Notification
 {
 public:

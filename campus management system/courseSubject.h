@@ -1,4 +1,3 @@
-
 #pragma once
 
 #include "CourseObserver.h"
