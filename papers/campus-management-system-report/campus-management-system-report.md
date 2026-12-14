@@ -176,9 +176,5 @@ channel classes, and a Factory Method variant in which each faculty decides its 
 
 # References
 
-1. E. Gamma, R. Helm, R. Johnson and J. Vlissides, *Design Patterns: Elements of Reusable Object-Oriented
-   Software*. Addison-Wesley, 1994.
-2. E. Freeman and E. Robson, *Head First Design Patterns*, 2nd ed. O'Reilly Media, 2020.
-3. Software Design Patterns course lectures 2 to 6 (Design Patterns, Observer, Decorator parts 1 and 2,
+1. Software Design Patterns course lectures 2 to 6 (Design Patterns, Observer, Decorator parts 1 and 2,
    Factory), 2026.
-4. Y. Hirose, *cpp-httplib*, version 0.18.3. https://github.com/yhirose/cpp-httplib
