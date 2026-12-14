@@ -27,94 +27,142 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="campus management system.cpp">
+    <ClCompile Include="BookingManager.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="student.cpp">
-      <Filter>models</Filter>
+    <ClCompile Include="BookingStrategy.cpp">
+      <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="instructor.cpp">
-      <Filter>models</Filter>
+    <ClCompile Include="Campus.cpp">
+      <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="course.cpp">
-      <Filter>models</Filter>
+    <ClCompile Include="Classroom.cpp">
+      <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="classroom.cpp">
-      <Filter>models</Filter>
+    <ClCompile Include="ConsoleDemo.cpp">
+      <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="emailNotification.cpp">
-      <Filter>factory pattern</Filter>
+    <ClCompile Include="Course.cpp">
+      <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="SMSnotification.cpp">
-      <Filter>factory pattern</Filter>
+    <ClCompile Include="EmailNotification.cpp">
+      <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="APPnotification.cpp">
-      <Filter>factory pattern</Filter>
+    <ClCompile Include="ImportantNotificationDecorator.cpp">
+      <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="notificationFactory.cpp">
-      <Filter>factory pattern</Filter>
+    <ClCompile Include="InAppNotification.cpp">
+      <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="RegularBookingStrategy.cpp">
-      <Filter>strategy pattern</Filter>
+    <ClCompile Include="Instructor.cpp">
+      <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="InstructorBookingStrategy.cpp">
-      <Filter>strategy pattern</Filter>
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="JsonWriter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="NotificationDecorator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="NotificationFactory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RegularBookingStrategy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SMSNotification.cpp">
+      <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="SpecialEventBookingStrategy.cpp">
-      <Filter>strategy pattern</Filter>
+      <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="BookingManager.cpp">
-      <Filter>strategy pattern</Filter>
+    <ClCompile Include="Student.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TimestampNotificationDecorator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WebServer.cpp">
+      <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="student.h">
-      <Filter>models</Filter>
+    <ClInclude Include="BookingManager.hpp">
+      <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="instructor.h">
-      <Filter>models</Filter>
+    <ClInclude Include="BookingStrategy.hpp">
+      <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="course.h">
-      <Filter>models</Filter>
+    <ClInclude Include="Campus.hpp">
+      <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="classroom.h">
-      <Filter>models</Filter>
+    <ClInclude Include="Classroom.hpp">
+      <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="courseObserver.h">
-      <Filter>observer pattern</Filter>
+    <ClInclude Include="ConsoleDemo.hpp">
+      <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="courseSubject.h">
-      <Filter>observer pattern</Filter>
+    <ClInclude Include="Course.hpp">
+      <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="notification.h">
-      <Filter>factory pattern</Filter>
+    <ClInclude Include="CourseObserver.hpp">
+      <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="emailNotification.h">
-      <Filter>factory pattern</Filter>
+    <ClInclude Include="CourseSubject.hpp">
+      <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="SMSnotification.h">
-      <Filter>factory pattern</Filter>
+    <ClInclude Include="EmailNotification.hpp">
+      <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="APPnotification.h">
-      <Filter>factory pattern</Filter>
+    <ClInclude Include="ImportantNotificationDecorator.hpp">
+      <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="notificationFactory.h">
-      <Filter>factory pattern</Filter>
+    <ClInclude Include="InAppNotification.hpp">
+      <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="BookingStrategy.h">
-      <Filter>strategy pattern</Filter>
+    <ClInclude Include="Instructor.hpp">
+      <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="RegularBookingStrategy.h">
-      <Filter>strategy pattern</Filter>
+    <ClInclude Include="InstructorBookingStrategy.hpp">
+      <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="InstructorBookingStrategy.h">
-      <Filter>strategy pattern</Filter>
+    <ClInclude Include="JsonWriter.hpp">
+      <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="SpecialEventBookingStrategy.h">
-      <Filter>strategy pattern</Filter>
+    <ClInclude Include="Notification.hpp">
+      <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="BookingManager.h">
-      <Filter>strategy pattern</Filter>
+    <ClInclude Include="NotificationDecorator.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="NotificationFactory.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RegularBookingStrategy.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SMSNotification.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SpecialEventBookingStrategy.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Student.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TimestampNotificationDecorator.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WebServer.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="third_party\httplib.h">
+      <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

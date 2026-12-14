@@ -1,59 +1,33 @@
+#include "BookingManager.hpp"
 
-#include "BookingManager.h"
+using namespace std;
 
-#include <iostream>
-
-BookingManager::BookingManager()
-{
-    strategy = nullptr;
+void BookingManager::setStrategy(unique_ptr<BookingStrategy> strategy) {
+    strategy_ = move(strategy);
 }
 
-void BookingManager::setStrategy(BookingStrategy* newStrategy)
-{
-    strategy = newStrategy;
-}
-
-bool BookingManager::bookClassroom(
-    const Classroom& classroom,
-    int attendees,
-    int daysInAdvance,
-    const std::string& timeSlot)
-{
-    if (strategy == nullptr)
-    {
-        std::cout << "Error: No booking strategy selected!\n";
-        return false;
+BookingResult BookingManager::bookClassroom(const Classroom& classroom, int attendees, int daysInAdvance,
+                                            const string& timeSlot) {
+    if (!strategy_) {
+        return { false, "None", "No booking strategy selected." };
     }
 
-    
-    for (const Reservation& reservation : reservations)
-    {
-        if (reservation.roomNumber == classroom.getRoomNumber() &&
-            reservation.timeSlot == timeSlot)
-        {
-            std::cout << "\n[FAILED] Classroom is already reserved "
-                << "for this time slot!\n";
-
-            return false;
+    for (const Reservation& reservation : reservations_) {
+        if (reservation.roomNumber == classroom.getRoomNumber() && reservation.timeSlot == timeSlot) {
+            return { false, strategy_->name(),
+                     "Room " + classroom.getRoomNumber() + " is already reserved for " + timeSlot + "." };
         }
     }
 
-    bool approved = strategy->book(
-        classroom,
-        attendees,
-        daysInAdvance
-    );
+    BookingDecision decision = strategy_->book(classroom, attendees, daysInAdvance);
 
-    if (approved)
-    {
-        reservations.push_back({
-            classroom.getRoomNumber(),
-            timeSlot
-            });
-
-        std::cout << "[SUCCESS] Classroom reserved successfully!\n";
+    if (decision.approved) {
+        reservations_.push_back({ classroom.getRoomNumber(), timeSlot, strategy_->name(), attendees });
     }
 
-    return approved;
+    return { decision.approved, strategy_->name(), decision.reason };
 }
 
+const vector<Reservation>& BookingManager::getReservations() const {
+    return reservations_;
+}

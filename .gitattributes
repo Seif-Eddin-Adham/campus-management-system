@@ -1,0 +1,10 @@
+# Let GitHub report the project by its own code: C++.
+*.hpp linguist-language=C++
+*.cpp linguist-language=C++
+
+# Third-party single-header HTTP library, vendored unchanged.
+campus[[:space:]]management[[:space:]]system/third_party/** linguist-vendored
+
+# Report sources and the scripts that draw its figures.
+papers/** linguist-documentation
+.impeccable/** linguist-documentation

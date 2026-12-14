@@ -1,31 +1,21 @@
-#include "RegularBookingStrategy.h"
+#include "RegularBookingStrategy.hpp"
 
-#include <iostream>
+using namespace std;
 
-bool RegularBookingStrategy::book(
-    const Classroom& classroom,
-    int attendees,
-    int daysInAdvance) const
-{
-    std::cout << "\n[REGULAR STUDENT BOOKING]\n";
-
-    if (daysInAdvance < 1 || daysInAdvance > 14)
-    {
-        std::cout << "Booking rejected!\n";
-        std::cout << "Students must book between 1 and 14 days in advance.\n";
-        return false;
+BookingDecision RegularBookingStrategy::book(const Classroom& classroom, int attendees, int daysInAdvance) const {
+    if (daysInAdvance < 1 || daysInAdvance > 14) {
+        return { false, "Students must book 1 to 14 days in advance." };
     }
 
-    if (attendees <= 0 || attendees > classroom.getCapacity())
-    {
-        std::cout << "Booking rejected!\n";
-        std::cout << "Invalid number of attendees or insufficient capacity.\n";
-        return false;
+    BookingDecision capacity = checkCapacity(classroom, attendees);
+    if (!capacity.approved) {
+        return capacity;
     }
 
-    std::cout << "Booking approved!\n";
-    std::cout << "Room: " << classroom.getRoomNumber() << '\n';
-    std::cout << "Attendees: " << attendees << '\n';
+    return { true, "Within the Regular rules: 1 to 14 days ahead, room fits " +
+                   to_string(attendees) + " of " + to_string(classroom.getCapacity()) + "." };
+}
 
-    return true;
+string RegularBookingStrategy::name() const {
+    return "Regular";
 }

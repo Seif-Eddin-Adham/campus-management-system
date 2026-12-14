@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Management System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="bar">
+    <span class="brand">Campus Management System</span>
+    <nav class="tabs" role="tablist" aria-label="Views">
+      <button role="tab" id="tab-week" aria-controls="view-week" aria-selected="true">Week</button>
+      <button role="tab" id="tab-courses" aria-controls="view-courses" aria-selected="false" tabindex="-1">Courses</button>
+      <button role="tab" id="tab-students" aria-controls="view-students" aria-selected="false" tabindex="-1">Students</button>
+    </nav>
+    <button class="btn btn-ghost" id="reset" type="button">Reset sample data</button>
+  </header>
+
+  <div class="offline" id="offline" role="alert" hidden>
+    Lost the connection to the C++ server. Check that <strong>campus management system.exe</strong> is still running, then reload this page.
+  </div>
+
+  <main>
+    <!-- WEEK -->
+    <section class="view view-week" id="view-week" role="tabpanel" aria-labelledby="tab-week">
+      <div class="sheet timetable-wrap">
+        <div class="sheet-head">
+          <h1>Week timetable</h1>
+          <ul class="legend" aria-label="Legend">
+            <li><span class="key key-course"></span>Course meeting</li>
+            <li><span class="key key-booking"></span>Room booking</li>
+            <li><span class="key key-change"></span>Just changed</li>
+          </ul>
+        </div>
+        <div class="timetable" id="timetable" aria-label="Week timetable, Sunday to Thursday"></div>
+        <p class="offgrid" id="offgrid" hidden></p>
+      </div>
+
+      <aside class="dock">
+        <form class="panel" id="schedule-form">
+          <h2>Change a course's schedule</h2>
+          <label class="field">
+            <span>Course</span>
+            <select id="schedule-course" name="courseCode"></select>
+          </label>
+          <p class="current" id="schedule-current"></p>
+          <div class="row">
+            <label class="field">
+              <span>Day</span>
+              <select id="schedule-day" name="day"></select>
+            </label>
+            <label class="field">
+              <span>Time</span>
+              <select id="schedule-time" name="time"></select>
+            </label>
+          </div>
+          <button class="btn btn-primary" type="submit">Change schedule</button>
+          <p class="error" id="schedule-error" role="alert" hidden></p>
+          <div class="observers" id="observers" aria-live="polite"></div>
+        </form>
+
+        <form class="panel" id="booking-form">
+          <h2>Book a room</h2>
+          <fieldset class="segmented" id="strategy">
+            <legend>Booking strategy</legend>
+            <label><input type="radio" name="strategy" value="regular" checked><span>Regular</span></label>
+            <label><input type="radio" name="strategy" value="instructor"><span>Instructor</span></label>
+            <label><input type="radio" name="strategy" value="event"><span>Special event</span></label>
+          </fieldset>
+          <p class="rule" id="strategy-rule"></p>
+          <label class="field">
+            <span>Room</span>
+            <select id="booking-room" name="room"></select>
+          </label>
+          <div class="row">
+            <label class="field">
+              <span>Day</span>
+              <select id="booking-day" name="day"></select>
+            </label>
+            <label class="field">
+              <span>Time</span>
+              <select id="booking-time" name="time"></select>
+            </label>
+          </div>
+          <div class="row">
+            <label class="field">
+              <span>Attendees</span>
+              <input id="booking-attendees" name="attendees" type="number" inputmode="numeric" value="20" required>
+            </label>
+            <label class="field">
+              <span>Days in advance</span>
+              <input id="booking-days" name="days" type="number" inputmode="numeric" value="5" required>
+            </label>
+          </div>
+          <button class="btn btn-primary" type="submit">Book room</button>
+          <div class="verdict" id="verdict" aria-live="polite"></div>
+        </form>
+      </aside>
+    </section>
+
+    <!-- COURSES -->
+    <section class="view view-split" id="view-courses" role="tabpanel" aria-labelledby="tab-courses" hidden>
+      <div class="sheet">
+        <div class="sheet-head"><h1>Courses</h1></div>
+        <table class="table">
+          <thead>
+            <tr><th>Code</th><th>Title</th><th class="hide-sm">Instructor</th><th>Schedule</th><th class="num">Seats</th></tr>
+          </thead>
+          <tbody id="course-rows"></tbody>
+        </table>
+      </div>
+      <aside class="dock">
+        <div class="panel" id="course-detail"></div>
+      </aside>
+    </section>
+
+    <!-- STUDENTS -->
+    <section class="view view-split" id="view-students" role="tabpanel" aria-labelledby="tab-students" hidden>
+      <div class="sheet">
+        <div class="sheet-head"><h1>Students</h1></div>
+        <table class="table">
+          <thead>
+            <tr><th class="num">ID</th><th>Name</th><th>Notify by</th><th class="hide-sm">Courses</th><th class="num">Inbox</th></tr>
+          </thead>
+          <tbody id="student-rows"></tbody>
+        </table>
+        <form class="add-student" id="add-student">
+          <h2>Add a student</h2>
+          <div class="row row-3">
+            <label class="field"><span>Name</span><input name="name" required autocomplete="off"></label>
+            <label class="field"><span>Email</span><input name="email" type="email" required autocomplete="off"></label>
+            <label class="field">
+              <span>Notify by</span>
+              <select name="preference">
+                <option value="email">Email</option>
+                <option value="sms">SMS</option>
+                <option value="inapp" selected>In-App</option>
+              </select>
+            </label>
+          </div>
+          <button class="btn btn-secondary" type="submit">Add student</button>
+          <p class="note" id="add-student-note" aria-live="polite"></p>
+        </form>
+      </div>
+      <aside class="dock">
+        <div class="panel" id="student-detail"></div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

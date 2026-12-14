@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T23:38:25.021432+00:00",
+  "title": "Design System: Campus Management System",
+  "extensions": {
+    "colorMeta": {
+      "registrar-navy": {
+        "role": "neutral",
+        "displayName": "Registrar Navy",
+        "canonical": "oklch(25.2% 0.056 264.0)",
+        "tonalRamp": [
+          "#020921",
+          "#172440",
+          "#34425d",
+          "#54617c",
+          "#76839b",
+          "#9aa5bc",
+          "#bfc9dd",
+          "#e6efff"
+        ]
+      },
+      "navy-raised": {
+        "role": "neutral",
+        "displayName": "Navy Raised",
+        "canonical": "oklch(32.5% 0.074 266.0)",
+        "tonalRamp": [
+          "#020825",
+          "#152347",
+          "#304068",
+          "#506086",
+          "#7382a4",
+          "#97a5c4",
+          "#bdc9e4",
+          "#e4efff"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "oklch(45.4% 0.048 266.5)",
+        "tonalRamp": [
+          "#060a19",
+          "#1c2438",
+          "#37415a",
+          "#55617c",
+          "#77829b",
+          "#9ba5bb",
+          "#c1c9dc",
+          "#e8effe"
+        ]
+      },
+      "ink-faint": {
+        "role": "neutral",
+        "displayName": "Faint Ink",
+        "canonical": "oklch(56.4% 0.044 269.1)",
+        "tonalRamp": [
+          "#070b15",
+          "#1f2534",
+          "#3a4155",
+          "#586179",
+          "#78829c",
+          "#9ca5bd",
+          "#c1c9de",
+          "#e7eeff"
+        ]
+      },
+      "blue-grey-ground": {
+        "role": "neutral",
+        "displayName": "Blue-Grey Ground",
+        "canonical": "oklch(94.3% 0.009 264.5)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#242527",
+          "#404245",
+          "#5f6165",
+          "#808287",
+          "#a3a5aa",
+          "#c6c9cf",
+          "#ebeef4"
+        ]
+      },
+      "sheet-white": {
+        "role": "neutral",
+        "displayName": "Sheet White",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "oklch(89.0% 0.016 262.7)",
+        "tonalRamp": [
+          "#090b0f",
+          "#23252a",
+          "#3f4248",
+          "#5e6168",
+          "#7e828b",
+          "#a0a5ae",
+          "#c4c9d4",
+          "#e9eff9"
+        ]
+      },
+      "rule-soft": {
+        "role": "neutral",
+        "displayName": "Soft Rule",
+        "canonical": "oklch(94.0% 0.009 264.5)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#242528",
+          "#404245",
+          "#5f6165",
+          "#808287",
+          "#a3a5aa",
+          "#c6c9cf",
+          "#ebeef4"
+        ]
+      },
+      "head-tint": {
+        "role": "neutral",
+        "displayName": "Head Tint",
+        "canonical": "oklch(97.3% 0.006 264.5)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242527",
+          "#414244",
+          "#606164",
+          "#818285",
+          "#a3a5a8",
+          "#c7c9cd",
+          "#eceef2"
+        ]
+      },
+      "field-stroke": {
+        "role": "neutral",
+        "displayName": "Field Stroke",
+        "canonical": "oklch(79.7% 0.029 265.4)",
+        "tonalRamp": [
+          "#080b11",
+          "#21252e",
+          "#3d424d",
+          "#5b616e",
+          "#7b8292",
+          "#9da5b7",
+          "#c0c9dc",
+          "#e6efff"
+        ]
+      },
+      "correction": {
+        "role": "primary",
+        "displayName": "Correction Vermilion",
+        "canonical": "oklch(56.7% 0.176 35.4)",
+        "tonalRamp": [
+          "#280000",
+          "#500000",
+          "#7b1500",
+          "#a9310e",
+          "#d35433",
+          "#f28063",
+          "#ffab90",
+          "#ffd6bf"
+        ],
+        "note": "Deliberate accessibility adaptation of contract #e4572e: white 15-17px text on #e4572e fails 4.5:1."
+      },
+      "correction-deep": {
+        "role": "primary",
+        "displayName": "Correction Deep",
+        "canonical": "oklch(49.9% 0.156 34.6)",
+        "tonalRamp": [
+          "#260000",
+          "#4e0000",
+          "#791a01",
+          "#a73519",
+          "#c66048",
+          "#e38a74",
+          "#ffb4a1",
+          "#ffdecf"
+        ]
+      },
+      "correction-tint": {
+        "role": "primary",
+        "displayName": "Correction Tint",
+        "canonical": "oklch(94.7% 0.021 39.4)",
+        "tonalRamp": [
+          "#0f0a08",
+          "#2a2321",
+          "#49403d",
+          "#695e5b",
+          "#8c7f7b",
+          "#b0a19d",
+          "#d5c5c0",
+          "#fceae4"
+        ]
+      },
+      "tab-underline": {
+        "role": "primary",
+        "displayName": "Contract Vermilion (tab underline only)",
+        "canonical": "oklch(63.7% 0.184 36.5)",
+        "tonalRamp": [
+          "#280000",
+          "#500000",
+          "#7b1700",
+          "#a8330d",
+          "#d74f28",
+          "#fc7854",
+          "#ffa482",
+          "#ffcfb1"
+        ],
+        "note": "Contract vermilion retained only for the text-free 4px active-tab underline."
+      },
+      "register-teal": {
+        "role": "secondary",
+        "displayName": "Register Teal",
+        "canonical": "oklch(52.5% 0.084 184.2)",
+        "tonalRamp": [
+          "#00110d",
+          "#002e28",
+          "#004e46",
+          "#177066",
+          "#479188",
+          "#75b3aa",
+          "#a2d5cd",
+          "#d0f9f2"
+        ],
+        "note": "Deliberate accessibility adaptation of contract #2a9d8f: white 15-17px text on #2a9d8f fails 4.5:1."
+      },
+      "register-tint": {
+        "role": "secondary",
+        "displayName": "Register Tint",
+        "canonical": "oklch(94.5% 0.017 183.5)",
+        "tonalRamp": [
+          "#070c0b",
+          "#202725",
+          "#3c4442",
+          "#5a6462",
+          "#7a8583",
+          "#9ba8a6",
+          "#becdca",
+          "#e3f3f0"
+        ]
+      },
+      "refusal": {
+        "role": "tertiary",
+        "displayName": "Refusal Red",
+        "canonical": "oklch(50.0% 0.182 29.5)",
+        "tonalRamp": [
+          "#2a0000",
+          "#540000",
+          "#810000",
+          "#b12116",
+          "#d05546",
+          "#ed8273",
+          "#ffaea0",
+          "#ffdace"
+        ]
+      },
+      "refusal-tint": {
+        "role": "tertiary",
+        "displayName": "Refusal Tint",
+        "canonical": "oklch(95.6% 0.019 25.6)",
+        "tonalRamp": [
+          "#0f0a09",
+          "#2a2322",
+          "#48403f",
+          "#695e5d",
+          "#8b7f7e",
+          "#afa1a0",
+          "#d4c5c3",
+          "#fbeae8"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Sheet titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Dock panel titles."
+      },
+      "subtitle": {
+        "displayName": "Subtitle",
+        "purpose": "Sub-heads inside panels."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default text, tabular figures; 16px under 760px."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels, hour labels, legends, helper copy."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Block text, table headers, notes, errors."
+      },
+      "stamp": {
+        "displayName": "Stamp",
+        "purpose": "Uppercase notification channel stamp only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "selection-ring",
+        "value": "0 0 0 3px #fff, 0 0 0 5px #14213d",
+        "purpose": "Selected timetable block; ring takes the block's own colour (#c8431f for a changed block)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All entrances."
+      },
+      {
+        "name": "set-in",
+        "value": "260ms translateY(-6px) + fade from 0.2",
+        "purpose": "New timetable block, verdict (220ms), notified list rows staggered 40ms."
+      },
+      {
+        "name": "strike-draw",
+        "value": "420ms, 120ms delay, background-size 0% to 100%",
+        "purpose": "Vermilion strike drawing through a moved block's code."
+      },
+      {
+        "name": "state-transition",
+        "value": "150ms colour transitions",
+        "purpose": "Hover on buttons, tabs, blocks, segments."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "all animation and transition none",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "1180px"
+      },
+      {
+        "name": "compact",
+        "value": "760px"
+      }
+    ],
+    "layout": {
+      "barHeight": "60px",
+      "gap": "20px",
+      "pagePadding": "28px",
+      "dockWidth": "400px (week) / 420px (tables)"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Vermilion action that makes a change or a booking.",
+      "html": "<button class=\"ds-btn-primary\">Change schedule</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:1px solid transparent;border-radius:4px;background:#c8431f;color:#fff;font:700 17px/1.4 Barlow,'Segoe UI',sans-serif;cursor:pointer;transition:background-color 150ms}.ds-btn-primary:hover{background:#a9361a}.ds-btn-primary:focus-visible{outline:3px solid #14213d;outline-offset:2px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Navy additive action (Add student, Enroll).",
+      "html": "<button class=\"ds-btn-secondary\">Add student</button>",
+      "css": ".ds-btn-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:1px solid transparent;border-radius:4px;background:#14213d;color:#fff;font:700 17px/1.4 Barlow,'Segoe UI',sans-serif;cursor:pointer;transition:background-color 150ms}.ds-btn-secondary:hover{background:#22325a}.ds-btn-secondary:focus-visible{outline:3px solid #14213d;outline-offset:2px}"
+    },
+    {
+      "name": "Ghost Button (on bar)",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Outlined button on the navy bar (Reset sample data).",
+      "html": "<div class=\"ds-bar-demo\"><button class=\"ds-btn-ghost\">Reset sample data</button></div>",
+      "css": ".ds-bar-demo{background:#14213d;padding:11px 16px}.ds-btn-ghost{min-height:38px;padding:0 18px;border:1px solid #4c5c82;border-radius:4px;background:transparent;color:#fff;font:700 17px/1.4 Barlow,'Segoe UI',sans-serif;cursor:pointer;transition:background-color 150ms,border-color 150ms}.ds-btn-ghost:hover{background:#22325a;border-color:#8592b3}.ds-btn-ghost:focus-visible{outline:3px solid #fff;outline-offset:2px}"
+    },
+    {
+      "name": "Select Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Labelled 44px field with navy focus outline and vermilion caret.",
+      "html": "<label class=\"ds-field\"><span>Course</span><input class=\"ds-input\" value=\"CS301 · Software Design Patterns\"></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:5px;font-family:Barlow,'Segoe UI',sans-serif}.ds-field>span{font-size:16px;font-weight:600;color:#4a5672}.ds-input{min-height:44px;padding:0 12px;border:1px solid #b4bdd0;border-radius:4px;background:#fff;color:#14213d;font:500 17px/1.4 Barlow,'Segoe UI',sans-serif;caret-color:#c8431f}.ds-input:hover{border-color:#8892aa}.ds-input:focus-visible{outline:3px solid #14213d;outline-offset:0;border-color:#14213d}"
+    },
+    {
+      "name": "Tab Bar",
+      "kind": "nav",
+      "refersTo": "tab-underline",
+      "description": "Navy bar tabs; selected tab carries the contract-vermilion underline.",
+      "html": "<nav class=\"ds-tabs\"><button class=\"ds-tab\" aria-selected=\"true\">Week</button><button class=\"ds-tab\">Courses</button><button class=\"ds-tab\">Students</button></nav>",
+      "css": ".ds-tabs{display:flex;gap:4px;height:60px;padding:0 16px;background:#14213d}.ds-tab{position:relative;height:100%;padding:0 16px;border:0;background:none;color:#b9c3d8;font:600 17px/1.4 Barlow,'Segoe UI',sans-serif;cursor:pointer;transition:color 150ms}.ds-tab:hover,.ds-tab[aria-selected=true]{color:#fff}.ds-tab[aria-selected=true]::after{content:'';position:absolute;left:12px;right:12px;bottom:0;height:4px;background:#e4572e}.ds-tab:focus-visible{outline:3px solid #fff;outline-offset:-6px}"
+    },
+    {
+      "name": "Channel Stamp",
+      "kind": "chip",
+      "refersTo": "channel-stamp",
+      "description": "Stamps the factory product that delivered a notification.",
+      "html": "<span class=\"ds-channel\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1.5\"/><path d=\"m3.5 6 8.5 7 8.5-7\"/></svg>Email</span>",
+      "css": ".ds-channel{display:inline-flex;align-items:center;gap:6px;padding:2px 9px;border:1.5px solid #14213d;border-radius:2px;background:#fff;color:#14213d;font:700 15px/1.4 Barlow,'Segoe UI',sans-serif;letter-spacing:.02em;text-transform:uppercase}.ds-channel svg{width:16px;height:16px}"
+    },
+    {
+      "name": "Segmented Strategy Control",
+      "kind": "custom",
+      "refersTo": "segmented-selected",
+      "description": "Three joined segments choosing the booking strategy; selected is solid navy.",
+      "html": "<div class=\"ds-seg\"><button aria-pressed=\"true\">Regular</button><button>Instructor</button><button>Special event</button></div>",
+      "css": ".ds-seg{display:grid;grid-template-columns:repeat(3,1fr)}.ds-seg button{min-height:44px;margin-left:-1px;border:1px solid #b4bdd0;background:#fff;color:#14213d;font:600 17px/1.1 Barlow,'Segoe UI',sans-serif;cursor:pointer;transition:background-color 150ms,color 150ms}.ds-seg button:first-child{margin-left:0;border-radius:4px 0 0 4px}.ds-seg button:last-child{border-radius:0 4px 4px 0}.ds-seg button:hover{background:#f4f6fa}.ds-seg button[aria-pressed=true]{position:relative;z-index:1;background:#14213d;border-color:#14213d;color:#fff}.ds-seg button:focus-visible{outline:3px solid #14213d;outline-offset:1px;position:relative;z-index:2}"
+    },
+    {
+      "name": "Timetable Blocks",
+      "kind": "custom",
+      "refersTo": "block-course",
+      "description": "Signature unit: course (navy), booking (teal), changed (vermilion), and the struck predecessor.",
+      "html": "<div class=\"ds-blocks\"><button class=\"ds-block\"><b>CS301</b><small>Software Design Patterns</small></button><div class=\"ds-block ds-block-booking\"><b>Lab 3</b><small>Instructor · 25 people</small></div><div class=\"ds-block ds-block-was\"><b>CS210</b><small>Data Structures</small></div><button class=\"ds-block ds-block-changed\"><b>CS210</b><small>Data Structures</small></button></div>",
+      "css": ".ds-blocks{display:grid;grid-template-columns:repeat(2,180px);gap:8px;font-family:Barlow,'Segoe UI',sans-serif}.ds-block{display:flex;flex-direction:column;gap:1px;padding:6px 9px;border:0;border-radius:2px;background:#14213d;color:#fff;font:500 15px/1.2 Barlow,'Segoe UI',sans-serif;text-align:left;cursor:pointer;transition:background-color 150ms,box-shadow 150ms}.ds-block b{font-size:16px}.ds-block small{font-size:16px;color:#c9d1e3}.ds-block:hover{background:#22325a}.ds-block:focus-visible{box-shadow:0 0 0 3px #fff,0 0 0 5px #14213d;outline:none}.ds-block-booking,.ds-block-booking:hover{background:#1f7a70;cursor:default}.ds-block-booking small{color:#d3ece8}.ds-block-changed,.ds-block-changed:hover{background:#c8431f}.ds-block-changed small{color:#fde3da}.ds-block-changed:focus-visible{box-shadow:0 0 0 3px #fff,0 0 0 5px #c8431f}.ds-block-was,.ds-block-was:hover{background:transparent;border:1.5px dashed #a9b2c6;color:#6b7590;cursor:default}.ds-block-was b{align-self:flex-start;background:linear-gradient(#c8431f,#c8431f) no-repeat 0 58%/100% 2px}.ds-block-was small{color:#6b7590}"
+    },
+    {
+      "name": "Booking Verdict",
+      "kind": "card",
+      "refersTo": "verdict-refused",
+      "description": "States the booking result and the strategy that judged it.",
+      "html": "<div class=\"ds-verdict ds-verdict-bad\"><span class=\"ds-verdict-head\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m9 9 6 6m0-6-6 6\"/></svg>Rejected by the Regular strategy</span><span>Students must book 1 to 14 days ahead.</span><span class=\"ds-by\">B-204, Sun 10:00 · 20 attendees, 30 days ahead</span></div>",
+      "css": ".ds-verdict{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border:1px solid;border-radius:4px;color:#14213d;font:500 17px/1.4 Barlow,'Segoe UI',sans-serif}.ds-verdict-head{display:flex;align-items:center;gap:8px;font-weight:700;font-size:18px}.ds-verdict-head svg{width:20px;height:20px}.ds-by{color:#4a5672}.ds-verdict-bad{background:#fdecea;border-color:#f3c4bf}.ds-verdict-bad .ds-verdict-head{color:#b42318}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Registrar's Correction Sheet",
+    "overview": "The campus is drawn as its term timetable. A white sheet, ruled in cool grey hairlines, sits on a blue-grey ground under a registrar-navy bar. Course meetings are set as navy blocks in the Sun–Thu, 08:00–17:00 grid's column rhythm; room bookings are set in register teal; and the one thing that just changed is set in correction vermilion beside its struck, dashed-outline predecessor. Nothing is silently overwritten: a correction is visible as a correction.\n\nDensity is that of a working register, not a dashboard. Type is large for projection (17px body, nothing in the working UI below 15px on desktop), contrast is strong, and every figure is tabular. Surfaces are flat sheets and panels side by side, never cards inside cards. The system refuses the stat-card admin dashboard with a sidebar: the timetable itself is the home view, and the right-hand dock holds the forms that act on it.\n\nThe contract named vermilion `#e4572e` and teal `#2a9d8f`. The build deliberately darkens both to the `correction` and `register-teal` tokens because white 15–17px text on the contract values fails 4.5:1. This is an accessibility adaptation, not drift: the contract vermilion survives only as the active-tab underline (`tab-underline`), a 4px bar that carries no text.",
+    "keyCharacteristics": [
+      "Navy for what is, teal for what is booked, vermilion for what just changed.",
+      "Corrections are struck and reset, never overwritten.",
+      "Flat white sheets on a blue-grey ground; hairline rules carry structure.",
+      "Barlow throughout, tabular figures, projection-sized type.",
+      "Square-cornered (2px blocks, 4px controls)."
+    ],
+    "rules": [
+      {
+        "name": "The Three Meanings Rule",
+        "body": "On the grid, navy means a scheduled meeting, teal means a room booking, vermilion means the latest correction. No fourth block colour; no accent used decoratively.",
+        "section": "colors"
+      },
+      {
+        "name": "The Text-Bearing Vermilion Rule",
+        "body": "Any vermilion that carries text uses `correction`, never the contract `#e4572e`. White on `#e4572e` fails 4.5:1; it is reserved for the text-free tab underline.",
+        "section": "colors"
+      },
+      {
+        "name": "The Projection Floor Rule",
+        "body": "Working text stays at 15px or larger on desktop. Hierarchy comes from weight (500 / 600 / 700) before size.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Rule",
+        "body": "`font-variant-numeric: tabular-nums` is set on the body and never turned off.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Sheet Rule",
+        "body": "Sheets and panels sit flat on the ground with a 1px `rule` border. Never add a shadow to lift a surface, and never nest a bordered panel inside another.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** use `correction` for any vermilion that carries text, and keep `tab-underline` for the text-free active-tab bar only.",
+      "**Do** show a change as a struck predecessor plus a vermilion new block, with the strike line in `correction` at 2px.",
+      "**Do** keep working text at 15px or above and body at 17px, with tabular figures, for projection.",
+      "**Do** separate surfaces with 1px `rule` borders on the `blue-grey-ground`, flat.",
+      "**Do** keep controls at a 44px minimum height with the 3px navy focus outline.",
+      "**Do** respect `prefers-reduced-motion`: all animation and transitions switch off."
+    ],
+    "donts": [
+      "**Don't** put white text on the contract vermilion `#e4572e` or contract teal `#2a9d8f`; both fail 4.5:1 at 15–17px.",
+      "**Don't** add a fourth block colour to the timetable or use vermilion decoratively.",
+      "**Don't** overwrite a schedule silently; the old slot must stay visible, struck.",
+      "**Don't** build a stat-card dashboard or a sidebar shell; the timetable is the home view.",
+      "**Don't** nest bordered cards inside panels or lift surfaces with drop shadows."
+    ]
+  }
+}

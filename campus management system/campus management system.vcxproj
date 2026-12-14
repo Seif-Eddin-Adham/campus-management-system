@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup Label="ProjectConfigurations">
     <ProjectConfiguration Include="Debug|Win32">
@@ -76,6 +76,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -90,6 +91,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -102,6 +104,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -116,6 +119,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -123,39 +127,53 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="APPnotification.cpp" />
     <ClCompile Include="BookingManager.cpp" />
-    <ClCompile Include="campus management system.cpp">
-      <LanguageStandard Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">stdcpp17</LanguageStandard>
-    </ClCompile>
-    <ClCompile Include="classroom.cpp" />
-    <ClCompile Include="course.cpp" />
-    <ClCompile Include="emailNotification.cpp" />
-    <ClCompile Include="instructor.cpp" />
+    <ClCompile Include="BookingStrategy.cpp" />
+    <ClCompile Include="Campus.cpp" />
+    <ClCompile Include="Classroom.cpp" />
+    <ClCompile Include="ConsoleDemo.cpp" />
+    <ClCompile Include="Course.cpp" />
+    <ClCompile Include="EmailNotification.cpp" />
+    <ClCompile Include="ImportantNotificationDecorator.cpp" />
+    <ClCompile Include="InAppNotification.cpp" />
+    <ClCompile Include="Instructor.cpp" />
     <ClCompile Include="InstructorBookingStrategy.cpp" />
-    <ClCompile Include="notificationFactory.cpp" />
+    <ClCompile Include="JsonWriter.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="NotificationDecorator.cpp" />
+    <ClCompile Include="NotificationFactory.cpp" />
     <ClCompile Include="RegularBookingStrategy.cpp" />
-    <ClCompile Include="SMSnotification.cpp" />
+    <ClCompile Include="SMSNotification.cpp" />
     <ClCompile Include="SpecialEventBookingStrategy.cpp" />
-    <ClCompile Include="student.cpp" />
+    <ClCompile Include="Student.cpp" />
+    <ClCompile Include="TimestampNotificationDecorator.cpp" />
+    <ClCompile Include="WebServer.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="APPnotification.h" />
-    <ClInclude Include="BookingManager.h" />
-    <ClInclude Include="BookingStrategy.h" />
-    <ClInclude Include="classroom.h" />
-    <ClInclude Include="course.h" />
-    <ClInclude Include="courseObserver.h" />
-    <ClInclude Include="courseSubject.h" />
-    <ClInclude Include="emailNotification.h" />
-    <ClInclude Include="InstructorBookingStrategy.h" />
-    <ClInclude Include="notification.h" />
-    <ClInclude Include="instructor.h" />
-    <ClInclude Include="notificationFactory.h" />
-    <ClInclude Include="RegularBookingStrategy.h" />
-    <ClInclude Include="SMSnotification.h" />
-    <ClInclude Include="SpecialEventBookingStrategy.h" />
-    <ClInclude Include="student.h" />
+    <ClInclude Include="BookingManager.hpp" />
+    <ClInclude Include="BookingStrategy.hpp" />
+    <ClInclude Include="Campus.hpp" />
+    <ClInclude Include="Classroom.hpp" />
+    <ClInclude Include="ConsoleDemo.hpp" />
+    <ClInclude Include="Course.hpp" />
+    <ClInclude Include="CourseObserver.hpp" />
+    <ClInclude Include="CourseSubject.hpp" />
+    <ClInclude Include="EmailNotification.hpp" />
+    <ClInclude Include="ImportantNotificationDecorator.hpp" />
+    <ClInclude Include="InAppNotification.hpp" />
+    <ClInclude Include="Instructor.hpp" />
+    <ClInclude Include="InstructorBookingStrategy.hpp" />
+    <ClInclude Include="JsonWriter.hpp" />
+    <ClInclude Include="Notification.hpp" />
+    <ClInclude Include="NotificationDecorator.hpp" />
+    <ClInclude Include="NotificationFactory.hpp" />
+    <ClInclude Include="RegularBookingStrategy.hpp" />
+    <ClInclude Include="SMSNotification.hpp" />
+    <ClInclude Include="SpecialEventBookingStrategy.hpp" />
+    <ClInclude Include="Student.hpp" />
+    <ClInclude Include="TimestampNotificationDecorator.hpp" />
+    <ClInclude Include="WebServer.hpp" />
+    <ClInclude Include="third_party\httplib.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

@@ -7,3 +7,14 @@ x86/
 *.suo
 *.VC.db
 *.VC.VC.opendb
+
+# Impeccable working files (screenshots, mockups)
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/questions/
+
+# Python caches from the report's figure scripts
+__pycache__/
+
+# Course lecture slides (course material, not ours to publish)
+Lec *.pdf

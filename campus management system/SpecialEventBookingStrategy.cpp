@@ -1,31 +1,21 @@
-#include "SpecialEventBookingStrategy.h"
+#include "SpecialEventBookingStrategy.hpp"
 
-#include <iostream>
+using namespace std;
 
-bool SpecialEventBookingStrategy::book(
-    const Classroom& classroom,
-    int attendees,
-    int daysInAdvance) const
-{
-    std::cout << "\n[SPECIAL EVENT BOOKING]\n";
-
-    if (daysInAdvance < 7 || daysInAdvance > 90)
-    {
-        std::cout << "Booking rejected!\n";
-        std::cout << "Special events require 7 to 90 days of advance booking.\n";
-        return false;
+BookingDecision SpecialEventBookingStrategy::book(const Classroom& classroom, int attendees, int daysInAdvance) const {
+    if (daysInAdvance < 7 || daysInAdvance > 90) {
+        return { false, "Special events need 7 to 90 days of advance booking." };
     }
 
-    if (attendees <= 0 || attendees > classroom.getCapacity())
-    {
-        std::cout << "Booking rejected!\n";
-        std::cout << "Invalid number of attendees or insufficient capacity.\n";
-        return false;
+    BookingDecision capacity = checkCapacity(classroom, attendees);
+    if (!capacity.approved) {
+        return capacity;
     }
 
-    std::cout << "Booking approved!\n";
-    std::cout << "Room: " << classroom.getRoomNumber() << '\n';
-    std::cout << "Attendees: " << attendees << '\n';
+    return { true, "Within the Special event rules: 7 to 90 days ahead, room fits " +
+                   to_string(attendees) + " of " + to_string(classroom.getCapacity()) + "." };
+}
 
-    return true;
+string SpecialEventBookingStrategy::name() const {
+    return "Special event";
 }
